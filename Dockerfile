@@ -344,6 +344,8 @@ RUN mkdir /azp/nuget \
     && ./recordversion.sh dotnet-outdated dotnet-outdated --version \
     && dotnet tool install --global azdomerger \
     && ./recordversion.sh --extract '^azdomerger' azdomerger dotnet tool list --global \
+    && dotnet tool install --global wcom-pr-validation \
+    && ./recordversion.sh --extract '^wcom-pr-validation' wcom-pr-validation dotnet tool list --global \
     && dotnet tool install --global dotnet-reportgenerator-globaltool --version 5.6.0 \
     && ./recordversion.sh --extract '^dotnet-reportgenerator-globaltool' ReportGenerator dotnet tool list --global \
     && dotnet tool install --global roslyn-language-server --prerelease \
